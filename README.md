@@ -1,55 +1,57 @@
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,100:374151&height=170&section=header&text=Dusan%20Stanojevic&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=open%20source%20%C2%B7%20build%20%C2%B7%20write%20%C2%B7%20learn&descAlignY=58&descSize=18" width="100%" alt="Dusan Stanojevic: open source · build · write · learn">
 
-# Hi, I'm Dusan 👋
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=18&pause=1600&color=6B7280&center=true&vCenter=true&width=600&lines=Building+Traceway+in+the+open;Writing+about+fun+tech;Building+a+Database;Open+source+by+default" alt="Building Traceway in the open. Writing about fun tech. Building a Database. Open source by default">
+</p>
 
-**Founder @ [Traceway](https://tracewayapp.com) · Making software reliability effortless**
+<p align="center"><b>Co-Founder @<a href="https://parcil.com">Parcil</a> &amp; @<a href="https://tracewayapp.com">Traceway</a></b></p>
 
-I've spent 14+ years in the trenches: coding, managing, founding and running a startup. Now I'm channeling all of that into developer tools that make observability less painful.
+<h3 align="center">Open Source</h3>
 
-I write about Go, reliability, distributed systems, and whatever else I'm nerding out about.
+<p align="center">
+  <a href="https://github.com/tracewayapp"><img src="https://img.shields.io/badge/Traceway-111827?style=for-the-badge" height="22" alt="Traceway"></a>
+  <a href="https://github.com/playframework"><img src="https://img.shields.io/badge/Play_Framework-111827?style=for-the-badge" height="22" alt="Play Framework"></a>
+  <a href="https://github.com/nats-nui"><img src="https://img.shields.io/badge/NATS_NUI-111827?style=for-the-badge&logo=natsdotio&logoColor=white" height="22" alt="NATS NUI"></a>
+</p>
 
-Wanna get in touch? Send me an email: dusan@tracewayapp.com
+<h3 align="center">Learning</h3>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dusanstanojeviccs)
-[![Traceway](https://img.shields.io/badge/Traceway-4F46E5?style=flat&logoColor=white)](https://tracewayapp.com)
-[![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=flat&logo=reddit&logoColor=white)](https://reddit.com/user/narrow-adventure)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:dusan@tracewayapp.com)
+<p align="center">
+  <img src="https://img.shields.io/badge/AI-7A3E9D?style=for-the-badge" alt="AI">
+  <a href="https://github.com/dusanstanojeviccs/data-structures-rust"><img src="https://img.shields.io/badge/Rust-B7410E?style=for-the-badge&logo=rust&logoColor=white" alt="Rust"></a>
+  <img src="https://img.shields.io/badge/Databases-316192?style=for-the-badge" alt="Databases">
+  <img src="https://img.shields.io/badge/Consumer--facing_products-C2410C?style=for-the-badge" alt="Consumer-facing products">
+</p>
 
-</div>
+<h3 align="center">Stack</h3>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black" alt="ClickHouse">
+  <img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka">
+  <img src="https://img.shields.io/badge/NATS-27AAE1?style=for-the-badge&logo=natsdotio&logoColor=white" alt="NATS">
+</p>
 
-### What I'm working on
+<h3 align="center">Writing</h3>
 
-🔭 **[Traceway](https://tracewayapp.com)** Software reliability tools that surface what matters before your users notice.
+<p align="center">
+  <a href="https://tracewayapp.com/blog/how-frontend-observability-works"><img src="https://img.shields.io/badge/Observability-Frontend_observability_guide-374151?style=for-the-badge&logo=opentelemetry&logoColor=white&labelColor=4F46E5" alt="How frontend observability works: a complete guide"></a>
+  <a href="https://tracewayapp.com/blog/deep-dive-into-the-sourcemaps"><img src="https://img.shields.io/badge/Observability-Where_source_maps_fall_short-374151?style=for-the-badge&logo=opentelemetry&logoColor=white&labelColor=4F46E5" alt="Deep dive into the JS/TS toolchain: how source maps fall short"></a>
+  <a href="https://tracewayapp.com/blog/system-design-of-a-symbolicator"><img src="https://img.shields.io/badge/Observability-Building_a_symbolicator-374151?style=for-the-badge&logo=opentelemetry&logoColor=white&labelColor=4F46E5" alt="System design: building a world-class symbolicator"></a>
+  <a href="https://tracewayapp.com/blog/reliable-apps-crash-so-why-does-go-recover-panics"><img src="https://img.shields.io/badge/Go-Why_net%2Fhttp_recovers_panics-374151?style=for-the-badge&logo=go&logoColor=white&labelColor=00ADD8" alt="Reliable apps crash: so why does net/http recover panics?"></a>
+  <a href="https://tracewayapp.com/blog/sqlite-vs-duckdb"><img src="https://img.shields.io/badge/Databases-SQLite_vs_DuckDB-374151?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=316192" alt="SQLite vs DuckDB on the same $16 box: every cliff moved 100x"></a>
+  <a href="https://tracewayapp.com/blog/break-sqlite-traceway"><img src="https://img.shields.io/badge/Databases-I_tried_to_break_SQLite-374151?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=316192" alt="I tried to break SQLite. The reads broke first."></a>
+  <a href="https://tracewayapp.com/blog/sqlite-observability-stack"><img src="https://img.shields.io/badge/Databases-Observability_on_SQLite-374151?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=316192" alt="I ran my entire observability stack on SQLite"></a>
+  <a href="https://tracewayapp.com/blog/flutter-symbolication"><img src="https://img.shields.io/badge/Flutter-Flutter_crash_by_hand-374151?style=for-the-badge&logo=flutter&logoColor=white&labelColor=02569B" alt="Reading an obfuscated Flutter crash by hand"></a>
+  <a href="https://tracewayapp.com/blog/flutter-session-replay"><img src="https://img.shields.io/badge/Flutter-Flutter_session_replay-374151?style=for-the-badge&logo=flutter&logoColor=white&labelColor=02569B" alt="Flutter session replay: see what the user did"></a>
+  <a href="https://tracewayapp.com/blog/auto-fix-loop"><img src="https://img.shields.io/badge/AI-Build_an_AI_SRE_agent-374151?style=for-the-badge&labelColor=7A3E9D" alt="How to build an AI SRE agent, part 1"></a>
+  <a href="https://tracewayapp.com/blog/mcp-server"><img src="https://img.shields.io/badge/AI-The_MCP_server_was_easy-374151?style=for-the-badge&labelColor=7A3E9D" alt="The MCP server was the easy part"></a>
+</p>
 
-✍️ **[Blog](https://tracewayapp.com/blog)** Writing about Go, system design, and the lessons I keep relearning.
+<p align="center"><a href="https://tracewayapp.com/blog">tracewayapp.com/blog</a></p>
 
-### Recent writing
-
-- [Deep dive into the JS/TS toolchain: How source maps fall short where it matters most](https://tracewayapp.com/blog/deep-dive-into-the-sourcemaps)
-- [I Ran My Entire Observability Stack on SQLite. You Probably Could Too.](https://tracewayapp.com/blog/sqlite-observability-stack)
-- [Flutter Session Replay: See What the User Did](https://tracewayapp.com/blog/flutter-session-replay)
-- [The MySQL-to-Postgres Migration That Saved $480K/Year: A Step-by-Step Guide](https://medium.com/@dusan.stanojevic.cs/the-mysql-to-postgres-migration-that-saved-480k-year-a-step-by-step-guide-4b0fa9f5bdb7)
-- [Stop Recovering Panics in Go: What Java Developers Get Wrong About Go Error Handling](https://medium.com/@dusan.stanojevic.cs/b7296550b90b)
-
-### Some of the tech I've been enjoying lately
-
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat&logo=svelte&logoColor=white)
-![NATS](https://img.shields.io/badge/NATS-27AAE1?style=flat&logo=natsdotio&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
-
-### 📚 Currently reading
-
-*Always have a book going. Ask me what's on the stack.*
-
----
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dusanstanojeviccs&hide_border=true" height="165" />
-</div>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,100:374151&height=40&section=footer" width="100%" alt="">
