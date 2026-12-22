@@ -12,6 +12,7 @@ I build developer tools and the companies around them. Right now that's [Tracewa
 - **[Traceway](https://github.com/tracewayapp/traceway)**: logs, traces, metrics, exceptions, session replay and AI tracing in one MIT-licensed binary. Point any OpenTelemetry exporter at it. Go backend, SvelteKit frontend, ClickHouse, SQLite or DuckDB underneath. The SDKs for Flutter, iOS, Android and the browser live in [tracewayapp](https://github.com/tracewayapp).
 - **[Parcil](https://parcil.com)**: connect a Shopify store and get recommendations you can act on, each with a confidence score and a projected impact.
 - **[Open Artifact](https://github.com/dusanstanojeviccs/open-artifact)**: I liked artifacts in Claude Code and wanted the same thing with any model, on a server I control. MIT, self-hosted, works over MCP.
+- **[smol-img](https://github.com/dusanstanojeviccs/smol-img)**: an image minifier in Rust for PNG, JPEG and WebP. It checks every output against SSIMULACRA2 and Butteraugli instead of guessing a quality slider, and comes out ahead of TinyPNG on PNGs. MIT, with a browser demo at [smol-img.com](https://smol-img.com).
 
 ## Writing
 - [I ran my entire observability stack on SQLite. You probably could too.](https://tracewayapp.com/blog/sqlite-observability-stack)
